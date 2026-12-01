@@ -37,12 +37,19 @@ dynamic = ["version"]
 [project.optional-dependencies]
 all = ["sunkit_pyvista"]
 tests = [
+<<<<<<<
   "pytest",
   "pytest-astropy",
   "pytest-mpl",
   "scikit-image",
   "sunkit-magex>=1.1.0",
   "sunkit_pyvista[all]",
+=======
+  "pytest>=8.3.0",
+  "pytest-doctestplus>=1.7.1",
+  "pytest-cov>=5.0.0",
+  "pytest-xdist>=3.6.1",
+>>>>>>>
 ]
 docs = [
   "sphinx",

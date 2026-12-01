@@ -37,10 +37,16 @@ dynamic = ["version"]
 [project.optional-dependencies]
 all = ["sunkit_pyvista"]
 tests = [
-  "pytest",
-  "pytest-astropy",
-  "pytest-mpl",
-  "scikit-image",
+  "pytest>=8.3.0",
+  "pytest-arraydiff>=0.5",
+  "pytest-cov>=5.0.0",
+  "pytest-doctestplus>=1.7.1",
+  "pytest-filter-subpackage>=0.1.2",
+  "pytest-mock>=3.17",
+  "pytest-mpl>=0.18.0",
+  "pytest-remotedata>=0.4.1",
+  "pytest-xdist>=3.6.1",
+  "scikit-image>=0.25.0",
   "sunkit-magex>=1.1.0",
   "sunkit_pyvista[all]",
 ]

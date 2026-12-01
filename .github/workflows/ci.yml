@@ -83,6 +83,7 @@ jobs:
           display: true
         - macos: py313
         - linux: py312-oldestdeps
+          toxdeps: tox-uv tox-pypi-filter pip
         - linux: py314-devdeps
 
   docs:
